@@ -1,4 +1,4 @@
-# ⛽ Sistema de Planejamento Estratégico de Longo Prazo (5 Anos) - Combustíveis BR
+# ⛽ Sistema de Planejamento Estratégico de Longo Prazo (5 Anos) 
 
 Sistema completo de FP&A para planejamento estratégico de 5 anos no mercado brasileiro de combustíveis, construído em **Python + Streamlit + Pandas + Plotly**.
 
